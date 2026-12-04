@@ -1,0 +1,186 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Associate Software Engineer portfolio focused on Java, Jakarta EE, REST APIs, databases, Linux and DevOps.">
+  <meta name="theme-color" content="#050816">
+  <title>Shamal Gunathilake — Associate Software Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span id="scrollProgress"></span></div>
+  <canvas id="ambientCanvas" aria-hidden="true"></canvas>
+
+  <header class="site-header" id="top">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#home" aria-label="Go to home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span class="brand-text">PORTFOLIO</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-menu" id="navMenu">
+        <a class="nav-link active" href="#home">Home</a>
+        <a class="nav-link" href="#about">About</a>
+        <a class="nav-link" href="#skills">Skills</a>
+        <a class="nav-link" href="#projects">Projects</a>
+        <a class="nav-link" href="#experience">Experience</a>
+        <a class="nav-link" href="#education">Education</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </div>
+      <button class="theme-toggle icon-button" type="button" aria-label="Switch to light theme">
+        <i class="fa-solid fa-sun" aria-hidden="true"></i>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero section" id="home">
+      <div class="hero-grid container">
+        <div class="hero-copy reveal">
+          <div class="eyebrow"><span class="status-dot"></span> Associate Software Engineer</div>
+          <p class="hero-kicker">Hello, I’m</p>
+          <h1 id="ownerName">Shamal Gunathilake</h1>
+          <div class="role-line"><span id="roleText">Software Engineer</span><span class="cursor" aria-hidden="true"></span></div>
+          <p class="hero-intro" id="heroIntro">Associate Software Engineer and final-year BIT student building Java enterprise applications, REST APIs and database-driven solutions.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">View my work <i class="fa-solid fa-arrow-right" aria-hidden="true"></i></a>
+            <a class="button button-secondary" id="cvLink" href="#" aria-disabled="true" title="Add a CV file to enable this link"><i class="fa-solid fa-download" aria-hidden="true"></i> Download CV</a>
+          </div>
+          <div class="hero-socials" id="heroSocials"></div>
+        </div>
+        <div class="hero-visual reveal" aria-label="Developer illustration">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="portrait-frame">
+            <div class="portrait-placeholder">
+              <img class="profile-image" src="assets/images/shamal-gunathilake-executive.png" alt="Shamal Gunathilake, polished executive in a modern office" width="768" height="960">
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="scroll-cue" href="#about" aria-label="Scroll to about section"><span></span></a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <header class="section-heading reveal"><p class="section-label">01 / About</p><h2>Engineering with purpose.</h2></header>
+        <div class="about-grid">
+          <article class="about-main card reveal">
+            <p class="lead" id="aboutLead">I am an Associate Software Engineer with a background in banking operations and hands-on experience building Java enterprise applications.</p>
+            <p>I work with Java 17, Jakarta EE, JAX-RS, JPA/Hibernate and PostgreSQL to build RESTful, database-driven systems. My banking experience gives me practical understanding of financial workflows, transaction accuracy and approval controls.</p>
+            <p>I am currently a final-year Bachelor of Information Technology student at UCSC and am expanding my knowledge in Linux administration, networking, DevOps fundamentals, Python and AI/ML.</p>
+          </article>
+          <div class="about-cards">
+            <article class="mini-card card reveal"><i class="fa-solid fa-code"></i><h3>Engineering mindset</h3><p>Clean logic, deliberate architecture and maintainable solutions.</p></article>
+            <article class="mini-card card reveal"><i class="fa-solid fa-route"></i><h3>Learning journey</h3><p>Building depth across backend engineering and modern cloud practices.</p></article>
+            <article class="mini-card card reveal"><i class="fa-solid fa-bullseye"></i><h3>Career objective</h3><p>Contribute to ambitious products and grow as an enterprise engineer.</p></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-heading reveal"><p class="section-label">02 / Skills</p><h2>A focused technology toolkit.</h2></header>
+        <div class="skill-grid" id="skillGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <header class="section-heading heading-row reveal"><div><p class="section-label">03 / Projects</p><h2>Selected work.</h2></div></header>
+        <div class="project-filter" role="group" aria-label="Filter projects">
+          <button class="filter-button active" type="button" data-filter="all">All</button>
+          <button class="filter-button" type="button" data-filter="backend">Backend</button>
+          <button class="filter-button" type="button" data-filter="web">Web</button>
+          <button class="filter-button" type="button" data-filter="exploratory">Exploratory</button>
+        </div>
+        <div class="project-grid" id="projectGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="workflow">
+      <div class="container">
+        <header class="section-heading reveal"><p class="section-label">04 / Workflow</p><h2>From idea to continuous improvement.</h2></header>
+        <div class="workflow" id="workflowList"></div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-heading reveal"><p class="section-label">05 / Experience</p><h2>Professional journey.</h2></header>
+        <div class="timeline" id="experienceTimeline"></div>
+      </div>
+    </section>
+
+    <section class="section" id="education">
+      <div class="container">
+        <header class="section-heading reveal"><p class="section-label">06 / Education</p><h2>Academic foundation.</h2></header>
+        <div class="education-grid" id="educationGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="interests">
+      <div class="container">
+        <header class="section-heading reveal"><p class="section-label">07 / Interests</p><h2>Curious by design.</h2></header>
+        <div class="interest-grid" id="interestGrid"></div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <header class="section-heading reveal"><p class="section-label">08 / Contact</p><h2>Let’s build something meaningful.</h2></header>
+        <div class="contact-grid">
+          <aside class="contact-details card reveal">
+            <p class="lead">Have a project, opportunity or simply a good technical idea? Start a conversation.</p>
+            <div class="contact-item"><i class="fa-solid fa-envelope"></i><div><span>Email</span><button class="text-button" id="copyEmail" type="button" data-email="">Add your email</button></div></div>
+            <div class="contact-item"><i class="fa-brands fa-linkedin"></i><div><span>LinkedIn</span><a id="linkedinLink" href="#" aria-disabled="true">Add LinkedIn URL</a></div></div>
+            <div class="contact-item"><i class="fa-brands fa-github"></i><div><span>GitHub</span><a id="githubLink" href="#" aria-disabled="true">Add GitHub URL</a></div></div>
+          </aside>
+          <form class="contact-form card reveal" id="contactForm" novalidate>
+            <div class="field-row">
+              <label for="name">Name<input id="name" name="name" type="text" autocomplete="name" required></label>
+              <label for="email">Email<input id="email" name="email" type="email" autocomplete="email" required></label>
+            </div>
+            <label for="subject">Subject<input id="subject" name="subject" type="text" required></label>
+            <label for="message">Message<textarea id="message" name="message" rows="6" required></textarea></label>
+            <p class="form-status" id="formStatus" role="status"></p>
+            <button class="button button-primary" type="submit">Create email draft <i class="fa-solid fa-paper-plane" aria-hidden="true"></i></button>
+            <p class="form-note">This demo creates an email draft locally; it does not transmit or store your message.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">&lt;/&gt;</span><span class="brand-text">PORTFOLIO</span></a>
+      <p>&copy; <span id="copyrightYear"></span> <span id="footerName">Shamal Gunathilake</span>. Built with intention.</p>
+      <div class="footer-links" id="footerLinks"></div>
+    </div>
+  </footer>
+
+  <button class="back-to-top icon-button" id="backToTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+
+  <dialog class="project-modal" id="projectModal" aria-labelledby="modalTitle">
+    <div class="modal-shell">
+      <button class="modal-close icon-button" type="button" aria-label="Close project details"><i class="fa-solid fa-xmark"></i></button>
+      <div id="modalContent"></div>
+    </div>
+  </dialog>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="assets/js/data.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
