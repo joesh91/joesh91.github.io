@@ -63,8 +63,9 @@
       <article class="skill-card reveal">
         <div class="skill-card-head">
           <i class="fa-solid ${escapeHtml(skill.icon)}" aria-hidden="true"></i>
-          <span class="skill-status ${skill.status === "Exploring" ? "exploring" : ""}">${escapeHtml(skill.status)}</span>
+          <span class="skill-status ${skill.status === "Exploring" || skill.status === "Learning" ? "exploring" : ""}">${escapeHtml(skill.status)}</span>
         </div>
+        <span class="skill-id" aria-label="Skill ID ${escapeHtml(skill.id)}">${escapeHtml(skill.id)}</span>
         <h3>${escapeHtml(skill.category)}</h3>
         <div class="skill-tags">${skill.items.map(item => `<span class="skill-tag">${escapeHtml(item)}</span>`).join("")}</div>
       </article>

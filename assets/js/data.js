@@ -10,13 +10,13 @@ window.portfolioData = {
     cv: "assets/cv/Shamal-Gunathilake-Associate-Software-Engineer-Resume.pdf"
   },
   skills: [
-    { category: "Programming languages", icon: "fa-code", status: "Established", items: ["Java 17", "PHP", "JavaScript", "Python"] },
-    { category: "Java & backend", icon: "fa-server", status: "Established", items: ["Jakarta EE", "JAX-RS", "REST APIs", "JPA", "Hibernate", "JWT"] },
-    { category: "Databases", icon: "fa-database", status: "Established", items: ["PostgreSQL", "MySQL", "MongoDB"] },
-    { category: "Frontend development", icon: "fa-window-maximize", status: "Established", items: ["HTML5", "CSS3", "JavaScript", "Bootstrap"] },
-    { category: "Development tools", icon: "fa-toolbox", status: "Established", items: ["Maven", "WildFly", "Git", "GitHub", "Eclipse", "IntelliJ IDEA"] },
-    { category: "Linux & networking", icon: "fa-terminal", status: "Learning", items: ["Ubuntu Linux", "Bash", "SSH", "DNS", "Routing", "Network troubleshooting"] },
-    { category: "Architecture & data", icon: "fa-diagram-project", status: "Established", items: ["MVC", "Layered architecture", "Data structures", "Algorithms"] }
+    { id: "LANG-01", category: "Programming languages", icon: "fa-code", status: "Established", items: ["Java 17", "PHP", "JavaScript", "Python"] },
+    { id: "BE-02", category: "Java & backend", icon: "fa-server", status: "Established", items: ["Jakarta EE", "JAX-RS", "REST APIs", "JPA", "Hibernate", "JWT"] },
+    { id: "DATA-03", category: "Databases", icon: "fa-database", status: "Established", items: ["PostgreSQL", "MySQL", "MongoDB"] },
+    { id: "WEB-04", category: "Frontend development", icon: "fa-window-maximize", status: "Established", items: ["HTML5", "CSS3", "JavaScript", "Bootstrap"] },
+    { id: "DEV-05", category: "Development tools", icon: "fa-toolbox", status: "Established", items: ["Maven", "WildFly", "Git", "GitHub", "Eclipse", "IntelliJ IDEA"] },
+    { id: "NET-06", category: "Linux & networking", icon: "fa-terminal", status: "Learning", items: ["Ubuntu Linux", "Bash", "SSH", "DNS", "Routing", "Network troubleshooting"] },
+    { id: "ARCH-07", category: "Architecture & data", icon: "fa-diagram-project", status: "Established", items: ["MVC", "Layered architecture", "Data structures", "Algorithms"] }
   ],
   projects: [
     {
